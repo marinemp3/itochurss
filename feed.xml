@@ -7,50 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 01:52:20 +0900</lastBuildDate>
-    <item>
-      <title>日本経済：高まる最低賃金引き上げによる賃金全体の押し上げ効果 －就業調整増加の回避には継続的な「年収の壁」見直しが必須－</title>
-      <link>https://www.itochu-research.com/ja/report/2026/3382/</link>
-      <description>伊藤忠総研のレポート: 日本経済：高まる最低賃金引き上げによる賃金全体の押し上げ効果 －就業調整増加の回避には継続的な「年収の壁」見直しが必須－</description>
-      <category>日本</category>
-      <category>高野 蒼太</category>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>米国経済：逆風を跳ねのける堅調な内需、金利高が徐々に重しに</title>
-      <link>https://www.itochu-research.com/ja/report/2026/3384/</link>
-      <description>伊藤忠総研のレポート: 米国経済：逆風を跳ねのける堅調な内需、金利高が徐々に重しに</description>
-      <category>北米</category>
-      <category>髙橋 尚太郎</category>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>需要超過見通しが迫る利上げ加速～改定見通し　－日本経済情報2026年9月号</title>
-      <link>https://www.itochu-research.com/ja/report/2026/3386/</link>
-      <description>伊藤忠総研のレポート: 需要超過見通しが迫る利上げ加速～改定見通し　－日本経済情報2026年9月号</description>
-      <category>日本</category>
-      <category>武田 淳</category>
-      <category>武内 浩二</category>
-      <category>高野 蒼太</category>
-      <category>北辻 宗幹</category>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>日本経済：原油輸入の拡大で貿易赤字が継続、中期的には黒字化へ</title>
-      <link>https://www.itochu-research.com/ja/report/2026/3387/</link>
-      <description>伊藤忠総研のレポート: 日本経済：原油輸入の拡大で貿易赤字が継続、中期的には黒字化へ</description>
-      <category>日本</category>
-      <category>北辻 宗幹</category>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>米国経済：ウォーシュFRBの政策方針と長期金利上昇の引き締めリスク</title>
-      <link>https://www.itochu-research.com/ja/report/2026/3388/</link>
-      <description>伊藤忠総研のレポート: 米国経済：ウォーシュFRBの政策方針と長期金利上昇の引き締めリスク</description>
-      <category>北米</category>
-      <category>髙橋 尚太郎</category>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 00:10:54 +0900</lastBuildDate>
     <item>
       <title>欧州経済：原油価格の再上昇を受け、ECBは利上げ継続へ</title>
       <link>https://www.itochu-research.com/ja/report/2026/3389/</link>
@@ -175,6 +132,51 @@
       <category>日本</category>
       <category>武田 淳</category>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>改定見通し～1％程度の成長続きインフレ圧力高まる　－日本経済情報2026年11月号</title>
+      <link>https://www.itochu-research.com/ja/report/2026/3464/</link>
+      <description>伊藤忠総研のレポート: 改定見通し～1％程度の成長続きインフレ圧力高まる　－日本経済情報2026年11月号</description>
+      <category>日本</category>
+      <category>武田 淳</category>
+      <category>武内 浩二</category>
+      <category>高野 蒼太</category>
+      <category>北辻 宗幹</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>中国経済：内需弱く外需好調、米中関係は安定と対立が併存</title>
+      <link>https://www.itochu-research.com/ja/report/2026/3465/</link>
+      <description>伊藤忠総研のレポート: 中国経済：内需弱く外需好調、米中関係は安定と対立が併存</description>
+      <category>中国</category>
+      <category>玉井 芳野</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>日本経済：2026年7～9月期GDP2次速報は下方修正、設備投資は上方修正も個人消費が下方修正に</title>
+      <link>https://www.itochu-research.com/ja/report/2026/3467/</link>
+      <description>伊藤忠総研のレポート: 日本経済：2026年7～9月期GDP2次速報は下方修正、設備投資は上方修正も個人消費が下方修正に</description>
+      <category>日本</category>
+      <category>武内 浩二</category>
+      <category>高野 蒼太</category>
+      <category>北辻 宗幹</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>英国経済：インフレ再燃でも景気は堅調</title>
+      <link>https://www.itochu-research.com/ja/report/2026/3469/</link>
+      <description>伊藤忠総研のレポート: 英国経済：インフレ再燃でも景気は堅調</description>
+      <category>欧州</category>
+      <category>高野 蒼太</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>日本経済：2027年春闘も5％弱の高い賃上げ率を予想</title>
+      <link>https://www.itochu-research.com/ja/report/2026/3475/</link>
+      <description>伊藤忠総研のレポート: 日本経済：2027年春闘も5％弱の高い賃上げ率を予想</description>
+      <category>日本</category>
+      <category>高野 蒼太</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
