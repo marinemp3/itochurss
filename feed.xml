@@ -7,23 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:08:33 +0900</lastBuildDate>
-    <item>
-      <title>中国経済：7～9 月成長率は小幅持ち直しも、内需低迷は継続 （改定見通し）</title>
-      <link>https://www.itochu-research.com/ja/report/2026/3428/</link>
-      <description>伊藤忠総研のレポート: 中国経済：7～9 月成長率は小幅持ち直しも、内需低迷は継続 （改定見通し）</description>
-      <category>中国</category>
-      <category>玉井 芳野</category>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>欧州経済：財政懸念と政情不安でフランスの金利が急騰</title>
-      <link>https://www.itochu-research.com/ja/report/2026/3430/</link>
-      <description>伊藤忠総研のレポート: 欧州経済：財政懸念と政情不安でフランスの金利が急騰</description>
-      <category>欧州</category>
-      <category>高野 蒼太</category>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Sat, 02 Jan 2027 00:12:53 +0900</lastBuildDate>
     <item>
       <title>インフレ加速の抑制役を期待される「デフレ脱却宣言」　－日本経済情報2026年10月号</title>
       <link>https://www.itochu-research.com/ja/report/2026/3433/</link>
@@ -177,6 +161,31 @@
       <category>日本</category>
       <category>武内 浩二</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>日本経済2026年の回顧と2027年の展望　－日本経済情報2026年12月号</title>
+      <link>https://www.itochu-research.com/ja/report/2026/3520/</link>
+      <description>伊藤忠総研のレポート: 日本経済2026年の回顧と2027年の展望　－日本経済情報2026年12月号</description>
+      <category>日本</category>
+      <category>武田 淳</category>
+      <category>武内 浩二</category>
+      <category>高野 蒼太</category>
+      <category>北辻 宗幹</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>2027年の世界経済見通し～インフレ収束、AIブーム継続で回復へ</title>
+      <link>https://www.itochu-research.com/ja/report/2026/3522/</link>
+      <description>伊藤忠総研のレポート: 2027年の世界経済見通し～インフレ収束、AIブーム継続で回復へ</description>
+      <category>グローバル</category>
+      <category>武田 淳</category>
+      <category>武内 浩二</category>
+      <category>髙橋 尚太郎</category>
+      <category>玉井 芳野</category>
+      <category>浅岡 嵩博</category>
+      <category>高野 蒼太</category>
+      <category>北辻 宗幹</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
